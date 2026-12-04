@@ -21,7 +21,7 @@ The geospatial analysis revealed a distinct pattern of foreclosures consistently
 3. **Cartographic Design:** Clipped boundary layers to Portland city limits to eliminate regional visual noise and applied paired color symbology to distinguish treatment-control neighborhood groups against FEMA flood zones.
 
 ## Map Visualization
-[Portland Floodplain Distressed Sales Map](images/distressed-properties-floodplain.png)
+[Portland Floodplain Distressed Sales Map] distressed-properties-floodplain.png
 
 ## Data Sources & Citations
 - **Property Data:** CoreLogic MLS Residential Property Data (1998–2024)
